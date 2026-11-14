@@ -20,15 +20,18 @@
         <main id="main-content">
             <div class="wrap milestones-layout">
                 <section class="presentation-selection" aria-labelledby="presentation-list-title">
-                    <h2 id="presentation-list-title">Presentations</h2>
+                    <div class="presentation-list-heading">
+                        <h2 id="presentation-list-title">Presentations</h2>
+                        <button class="presentation-mode-toggle" id="presentation-mode-toggle" type="button" aria-controls="presentation-list">Legacy Presentations</button>
+                    </div>
                     <ul class="presentation-list" id="presentation-list"></ul>
                 </section>
                 <section class="display" aria-label="Presentation viewer">
                     <div class="viewer-heading">
-                        <h2 id="presentation-title">Choose a presentation</h2>
+                        <h2 id="presentation-title"></h2>
                         <span class="slide-count" id="slide-count"></span>
                     </div>
-                    <div class="slide-frame">
+                    <div class="slide-frame" hidden>
                         <img class="slide-image" id="slide-image" alt="" hidden />
                         <div class="presentation-loader" id="presentation-loader" role="status" aria-live="polite" hidden>
                             Loading presentation…
@@ -37,7 +40,7 @@
                         <button class="slide-control next-slide" id="next-slide" type="button" aria-label="Next slide" disabled>›</button>
                         <button class="fullscreen-control" id="fullscreen-control" type="button" aria-label="Enter fullscreen">⛶ Fullscreen</button>
                     </div>
-                    <p class="viewer-status" id="viewer-status" role="status" aria-live="polite">Choose a presentation to begin.</p>
+                    <p class="viewer-status" id="viewer-status" role="status" aria-live="polite"></p>
                 </section>
             </div>
         </main>

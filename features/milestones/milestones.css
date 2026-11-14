@@ -47,10 +47,32 @@ body[data-current-page="milestones"] #main-content {
     overflow: hidden;
 }
 
+.presentation-list-heading {
+    display: grid;
+    gap: 0.6rem;
+    align-content: start;
+}
+
 .presentation-selection h2,
 .viewer-heading h2 {
     font-size: 1.5rem;
     text-transform: uppercase;
+}
+
+.presentation-mode-toggle {
+    justify-self: start;
+    max-width: 100%;
+    padding: 0.45rem 0.7rem;
+    border: 1.5px solid var(--rule);
+    background: var(--sheet);
+    color: var(--ink);
+    font: 600 0.9rem/1.3 var(--font-site);
+    cursor: pointer;
+}
+
+.presentation-mode-toggle:hover {
+    background: var(--hi);
+    color: var(--hi-ink);
 }
 
 .presentation-list {
@@ -116,12 +138,15 @@ body[data-current-page="milestones"] #main-content {
     position: relative;
     display: grid;
     place-items: center;
-    width: 100%;
-    height: 100%;
+    place-self: center;
     min-height: 0;
     overflow: hidden;
     border: 2px solid var(--rule);
     background: #101820;
+}
+
+.slide-frame[hidden] {
+    display: none;
 }
 
 .slide-image {
@@ -282,6 +307,11 @@ body[data-current-page="milestones"] footer.site {
     .presentation-selection h2,
     .viewer-heading h2 {
         font-size: clamp(1rem, 4vw, 1.5rem);
+    }
+
+    .presentation-mode-toggle {
+        padding: 0.35rem 0.45rem;
+        font-size: 0.75rem;
     }
 
     .presentation-list {
