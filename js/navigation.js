@@ -104,7 +104,7 @@ function createNavigation(basePath, currentPage) {
     const brand = document.createElement("a");
     brand.className = "brand";
     brand.href = `${basePath}index.html`;
-    brand.innerHTML = `<img class="menu-icon" src="${basePath}images/WebsiteIconOutline.png" alt="The Brand Icon" width="60" height="60"><p class="menu-title">Pending...</p>`;
+    brand.innerHTML = `<img class="menu-icon" src="${basePath}images/WebsiteIconOutline.png" alt="The Brand Icon" width="60" height="60"><p class="menu-title">The Music Pager</p>`;
 
     const menuToggle = document.createElement("button");
     menuToggle.className = "menu-toggle";
@@ -127,7 +127,7 @@ function createNavigation(basePath, currentPage) {
     }
 
     const simplePages = [
-        { label: "Team", id: "team", path: "pages/team/index.html" },
+        { label: "Solo", id: "team", path: "pages/team/index.html" },
         { label: "Notebook", id: "notebook", path: "pages/notebook/index.html" },
         {
             label: "Milestone Presentations",
@@ -227,7 +227,7 @@ function initializeFooter() {
 
     const footer = document.createElement("footer");
     footer.className = "site";
-    footer.textContent = "Copyright © by Arjun Shetty, Kushal Chavda, and Varun Nair · PLTW Design & Development · Barrington High School · Last entry November 11, 2026";
+    footer.textContent = "Copyright © by Arjun Shetty · PLTW Design & Development · Barrington High School · Last entry November 30, 2026";
     footerHost.replaceWith(footer);
 }
 

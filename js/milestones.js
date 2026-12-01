@@ -169,8 +169,8 @@ async function showSlide(slideNumber, isPresentationSelection = false) {
         fitSlideFrame(imageUrl.width, imageUrl.height);
         if (isPresentationSelection) {
             presentationLoader.hidden = true;
+            showSlideControls();
         }
-        showSlideControls();
 
         const [previousSlide, nextSlide] = await Promise.all([
             currentSlide > 1 ? findSlide(currentPresentation, currentSlide - 1) : null,
@@ -324,9 +324,7 @@ nextButton.addEventListener("click", () => {
     }
 });
 
-for (const eventName of ["pointermove", "pointerdown", "focusin", "keydown"]) {
-    slideFrame.addEventListener(eventName, showSlideControls);
-}
+slideFrame.addEventListener("pointermove", showSlideControls);
 
 fullscreenButton.addEventListener("click", async () => {
     try {
@@ -353,7 +351,6 @@ document.addEventListener("fullscreenchange", () => {
     } else if (slideImage.naturalWidth && slideImage.naturalHeight) {
         fitSlideFrame();
     }
-    showSlideControls();
 });
 
 document.addEventListener("keydown", (event) => {

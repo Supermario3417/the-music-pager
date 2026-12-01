@@ -386,7 +386,7 @@
     color: var(--ink);
 }
 .status.patent {
-    color: var(--hold);
+    color: var(--hi);
 }
 @media (max-width: 640px) {
     .pcard-body {

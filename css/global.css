@@ -1,3 +1,11 @@
+* {
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;    
+}
+
 :root {
     color-scheme:light;
 }
@@ -13,22 +21,24 @@ img {
 /* Layout: Google-Sites-style shell (dark nav bar with element dropdowns + slate hero banner per page) over graph-paper notebook content */
 :root {
     --paper: #f5f8f7;
-    --grid: rgba(64, 146, 168, 0.15);
+    --grid: rgba(168, 81, 64, 0.15);
     --sheet: #ffffff;
     --ink: #16202a;
-    --muted: #55626d;
-    --rule: #16202a;
-    --hi: #f6d54a;
-    --hi-ink: #16202a;
+    --muted: #6d5a55;
+    --rule: #2a1a16;
+    --hi: #935146;
+    --hi-ink: #2a1a16;
     --drop: #a8402c;
     --hold: #7d6410;
     --go: #2b7349;
+    --scrollbar-track: #c09f99;
+    --scrollbar-thumb: #74362d;
 
     /* site chrome: same in both themes, set explicitly */
-    --slate-1: #2f3a50;
-    --slate-2: #3c4864;
-    --slate-3: #4a5a80;
-    --chrome-ink: #f3f5f9;
+    --slate-1: #50332f;
+    --slate-2: #643f3c;
+    --slate-3: #804f4a;
+    --chrome-ink: #f9f4f3;
     --menu: #1f1f1f;
     --font-site: "Fira Sans", "Segoe UI", Helvetica, Arial, sans-serif;
     --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
@@ -37,37 +47,41 @@ img {
 }
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --paper: #0e1922;
-        --grid: rgba(120, 190, 220, 0.09);
-        --sheet: #13222e;
-        --ink: #e5edf2;
-        --muted: #9db0be;
-        --rule: #c7d5df;
-        --hi: #ecc93c;
-        --hi-ink: #16202a;
+        --paper: #22110e;
+        --grid: rgba(220, 133, 120, 0.2);
+        --sheet: #2e1713;
+        --ink: #f2e7e5;
+        --muted: #bea29d;
+        --rule: #dfcdc7;
+        --hi: #b1b1b1;
+        --hi-ink: #2a1a16;
         --drop: #e48b76;
         --hold: #dcbc55;
         --go: #72c99a;
+        --scrollbar-track: #552d26;
+        --scrollbar-thumb: #d0d0d0;
         color-scheme: dark;
     }
 }
 :root[data-theme="dark"] {
-    --paper: #0e1922;
-    --grid: rgba(120, 190, 220, 0.09);
-    --sheet: #13222e;
-    --ink: #e5edf2;
-    --muted: #9db0be;
-    --rule: #c7d5df;
-    --hi: #ecc93c;
+    --paper: #22130e;
+    --grid: rgba(220, 142, 120, 0.20);
+    --sheet: #2e1913;
+    --ink: #f2e7e5;
+    --muted: #bea29d;
+    --rule: #dfcdc7;
+    --hi: #b1b1b1;
     --hi-ink: #16202a;
     --drop: #e48b76;
     --hold: #dcbc55;
     --go: #72c99a;
+    --scrollbar-track: #51433f;
+    --scrollbar-thumb: #d0d0d0;
     color-scheme: dark;
 }
 * {
     box-sizing: border-box;
-    scrollbar-color: var(--hi) transparent;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
     scrollbar-width: thin;
 }
 *::-webkit-scrollbar {
@@ -75,12 +89,12 @@ img {
     height: 12px;
 }
 *::-webkit-scrollbar-track {
-    background: transparent;
+    background: var(--scrollbar-track);
 }
 *::-webkit-scrollbar-thumb {
     border: 3px solid transparent;
     border-radius: 999px;
-    background: var(--hi);
+    background: var(--scrollbar-thumb);
     background-clip: padding-box;
 }
 *::-webkit-scrollbar-button {
@@ -90,16 +104,16 @@ img {
     background: transparent;
 }
 *::-webkit-scrollbar-button:vertical:decrement {
-    border-bottom-color: var(--hi);
+    border-bottom-color: var(--scrollbar-thumb);
 }
 *::-webkit-scrollbar-button:vertical:increment {
-    border-top-color: var(--hi);
+    border-top-color: var(--scrollbar-thumb);
 }
 *::-webkit-scrollbar-button:horizontal:decrement {
-    border-right-color: var(--hi);
+    border-right-color: var(--scrollbar-thumb);
 }
 *::-webkit-scrollbar-button:horizontal:increment {
-    border-left-color: var(--hi);
+    border-left-color: var(--scrollbar-thumb);
 }
 body {
     background-color: var(--paper);
@@ -123,9 +137,14 @@ h2, h3 {
 p {
     margin: 0;
 }
+
 a {
     color: inherit;
 }
+a:hover {
+    color: var(--hi);
+}
+
 a:focus-visible, button:focus-visible {
     outline: 2px solid var(--hi);
     outline-offset: 3px;

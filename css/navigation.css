@@ -123,7 +123,7 @@
 
 
 .menu-icon {
-    margin-left: -70px;
+    margin-left: -45px;
     margin-right: 5px;
     margin-top: 5px;
     margin-bottom: 5px;
@@ -163,7 +163,7 @@ body[data-current-page="notebook"] footer.site {
     background: var(--paper);
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1300px) {
     .menu-toggle {
         display: block;
     }
