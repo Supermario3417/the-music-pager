@@ -12,7 +12,7 @@ const navigationGroups = [
         key: "sd",
         name: "Solution Design",
         elements: [
-            { letter: "D" },
+            { letter: "D", title: "Concept Sketches" },
             { letter: "E" },
             { letter: "F" }
         ]
@@ -227,7 +227,7 @@ function initializeFooter() {
 
     const footer = document.createElement("footer");
     footer.className = "site";
-    footer.textContent = "Copyright © by Arjun Shetty · PLTW Design & Development · Barrington High School · Last entry December 12, 2026";
+    footer.textContent = "Copyright © by Arjun Shetty · PLTW Design & Development · Barrington High School · Last entry December 15, 2026";
     footerHost.replaceWith(footer);
 }
 
