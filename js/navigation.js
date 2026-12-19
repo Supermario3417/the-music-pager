@@ -227,7 +227,7 @@ function initializeFooter() {
 
     const footer = document.createElement("footer");
     footer.className = "site";
-    footer.textContent = "Copyright © by Arjun Shetty · PLTW Design & Development · Barrington High School · Last entry December 15, 2026";
+    footer.textContent = "Copyright © by Arjun Shetty · PLTW Design & Development · Barrington High School · Last entry December 19, 2026";
     footerHost.replaceWith(footer);
 }
 
